@@ -1,0 +1,16 @@
+{
+  "name": "projet1",
+  "version": "1.0.0",
+  "description": "projet",
+  "license": "ISC",
+  "author": "wala",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
